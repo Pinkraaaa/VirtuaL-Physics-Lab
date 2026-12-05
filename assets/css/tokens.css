@@ -1,0 +1,185 @@
+/* ==========================================================================
+   Design tokens: the single place for colour, type, spacing, radius, shadow.
+   Themes: "Lab green" is the default (data-theme="light" or none), "Classic blue" is
+   data-theme="blue", and dark follows the device or data-theme="dark".
+   ========================================================================== */
+
+@font-face { font-family: "Lexend"; font-weight: 300; font-display: swap; src: url("../fonts/lexend-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lexend"; font-weight: 400; font-display: swap; src: url("../fonts/lexend-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lexend"; font-weight: 500; font-display: swap; src: url("../fonts/lexend-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lexend"; font-weight: 600; font-display: swap; src: url("../fonts/lexend-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lexend"; font-weight: 700; font-display: swap; src: url("../fonts/lexend-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  /* Typography */
+  --font-display: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Lexend", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Lexend", "Segoe UI", system-ui, sans-serif; /* readings use tabular figures */
+
+  --text-xs: 0.875rem;   /* 14px: smallest allowed, labels only */
+  --text-sm: 0.9375rem;  /* 15px */
+  --text-md: 1.0625rem;  /* 17px: body */
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);
+  --text-3xl: clamp(2.1rem, 1.5rem + 2.6vw, 3.25rem);
+  --text-4xl: clamp(2.5rem, 1.6rem + 3.8vw, 4.25rem);
+
+  /* Spacing scale (4px base) */
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem;
+  --s6: 2rem; --s7: 3rem; --s8: 4rem; --s9: 6rem;
+
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Colour: "Lab green", the default. Warm paper and lab green, after the first draft's colours
+     (Afia's and Filby's reviews), without its glow. */
+  --paper: #f5f2ec;
+  --surface: #ffffff;
+  --surface-2: #faf8f4;
+  --sunken: #ece7de;
+  --ink: #16201d;
+  --ink-2: #34403c;
+  --ink-3: #4a5652;
+  --line: #e2ddd3;
+  --line-strong: #c9c2b5;
+
+  --accent: #1d6a5a;
+  --accent-strong: #14503f;
+  --accent-soft: #e2efe9;
+  --on-accent: #ffffff;
+
+  --focus: #1658d6;
+  --danger: #b3261e;
+  --danger-soft: #fbe9e7;
+  --success: #1d6a37;
+  --success-soft: #e4f2e8;
+  --warning: #8a5300;
+  --warning-soft: #fbf0dc;
+
+  /* Area accents (muted, AA on white for text) */
+  --area-mechanics: #8f5b14;
+  --area-optics: #255c87;
+  --area-heat: #a3401f;
+  --area-electricity: #534a9b;
+
+  --shadow-1: 0 1px 2px rgb(22 32 29 / 0.06);
+  --shadow-2: 0 2px 8px rgb(22 32 29 / 0.09);
+  --shadow-3: 0 6px 18px rgb(22 32 29 / 0.13);
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur: 180ms;
+
+  /* The lab keeps a light palette in every theme so drawings look like paper */
+  --lab-room: #efebe3;
+  --lab-panel: #ffffff;
+  --lab-panel-solid: #ffffff;
+  --lab-panel-2: #faf8f4;
+  --lab-line: #e2ddd3;
+  --lab-ink: #16201d;
+  --lab-ink-2: #4a5652;
+  --lab-accent: #1d6a5a;
+  --lab-accent-strong: #14503f;
+  --lab-accent-soft: #e2efe9;
+  --lab-bench: #e8e3d9;
+  --lab-board: #d8d0c1;
+
+  color-scheme: light;
+}
+
+/* "Classic blue": the white and blue look of the second version */
+:root[data-theme="blue"] {
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f5f8fc;
+  --sunken: #eef2f7;
+  --ink: #14213d;
+  --ink-2: #34405a;
+  --ink-3: #4a556b;
+  --line: #dfe5ee;
+  --line-strong: #c3cddb;
+  --accent: #1c5fb8;
+  --accent-strong: #154a91;
+  --accent-soft: #e8f0fb;
+  --shadow-1: 0 1px 2px rgb(20 33 61 / 0.05);
+  --shadow-2: 0 2px 8px rgb(20 33 61 / 0.08);
+  --shadow-3: 0 6px 18px rgb(20 33 61 / 0.12);
+  --lab-room: #eef2f7;
+  --lab-panel-2: #f5f8fc;
+  --lab-line: #dfe5ee;
+  --lab-ink: #14213d;
+  --lab-ink-2: #4a5670;
+  --lab-accent: #1c5fb8;
+  --lab-accent-strong: #154a91;
+  --lab-accent-soft: #e8f0fb;
+  --lab-bench: #e9edf2;
+  --lab-board: #d9e0e9;
+}
+
+/* Dark colours when the device is set to dark and no theme was picked */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="blue"]) {
+    --paper: #121716;
+    --surface: #1a201f;
+    --surface-2: #1f2625;
+    --sunken: #0e1312;
+    --ink: #eef2f0;
+    --ink-2: #bcc6c2;
+    --ink-3: #9aa5a1;
+    --line: #2c3533;
+    --line-strong: #3d4845;
+    --accent: #5cc4a6;
+    --accent-strong: #84d8bf;
+    --accent-soft: #1d3530;
+    --on-accent: #0b1a16;
+    --focus: #8ab4ff;
+    --danger: #ff8a80;
+    --danger-soft: #3a1a18;
+    --success: #7fd69a;
+    --success-soft: #16301f;
+    --warning: #f2b45a;
+    --warning-soft: #33260f;
+    --area-mechanics: #e0a656;
+    --area-optics: #7fb6e3;
+    --area-heat: #f08a66;
+    --area-electricity: #aba3f0;
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow-2: 0 2px 6px rgb(0 0 0 / 0.35), 0 10px 24px -8px rgb(0 0 0 / 0.5);
+    --shadow-3: 0 6px 16px rgb(0 0 0 / 0.4), 0 24px 48px -12px rgb(0 0 0 / 0.6);
+    color-scheme: dark;
+  }
+}
+
+/* Dark colours when the student picks "Dark" */
+:root[data-theme="dark"] {
+  --paper: #121716;
+  --surface: #1a201f;
+  --surface-2: #1f2625;
+  --sunken: #0e1312;
+  --ink: #eef2f0;
+  --ink-2: #bcc6c2;
+  --ink-3: #9aa5a1;
+  --line: #2c3533;
+  --line-strong: #3d4845;
+  --accent: #5cc4a6;
+  --accent-strong: #84d8bf;
+  --accent-soft: #1d3530;
+  --on-accent: #0b1a16;
+  --focus: #8ab4ff;
+  --danger: #ff8a80;
+  --danger-soft: #3a1a18;
+  --success: #7fd69a;
+  --success-soft: #16301f;
+  --warning: #f2b45a;
+  --warning-soft: #33260f;
+  --area-mechanics: #e0a656;
+  --area-optics: #7fb6e3;
+  --area-heat: #f08a66;
+  --area-electricity: #aba3f0;
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-2: 0 2px 6px rgb(0 0 0 / 0.35), 0 10px 24px -8px rgb(0 0 0 / 0.5);
+  --shadow-3: 0 6px 16px rgb(0 0 0 / 0.4), 0 24px 48px -12px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}

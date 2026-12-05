@@ -1,0 +1,1079 @@
+[
+  {
+    "slug": "hookes-law",
+    "area": "mechanics",
+    "title": "Hooke's Law",
+    "full_title": "Verification of Hooke's Law",
+    "summary": "Load a spring 50 g at a time, read the pointer and find the spring constant from a graph of force against extension.",
+    "level": "SHS 2",
+    "difficulty": "Easy",
+    "duration": "25 min",
+    "lab_ready": false,
+    "aim": "To verify Hooke's law and determine the spring constant of a helical spring.",
+    "objectives": [
+      "Measure the extension of a spring for increasing loads.",
+      "Show that force is proportional to extension up to the elastic limit.",
+      "Find the spring constant k from the gradient of a graph."
+    ],
+    "concepts": [
+      {
+        "title": "Extension",
+        "body": "The increase in length of the spring: the pointer reading with a load minus the pointer reading with no load."
+      },
+      {
+        "title": "Hooke's law",
+        "body": "Up to the elastic limit, the extension of a spring is directly proportional to the force stretching it."
+      },
+      {
+        "title": "Elastic limit",
+        "body": "Beyond this load the spring no longer returns to its original length. It has a permanent extension."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Retort stand, boss and clamp",
+        "note": "Holds the spring firmly at the top."
+      },
+      {
+        "name": "Helical spring",
+        "note": "Springs A (k = 20 N/m) and B (k = 40 N/m), and an unknown spring C."
+      },
+      {
+        "name": "Pointer",
+        "note": "Fixed to the bottom of the spring and read against the metre rule."
+      },
+      {
+        "name": "Metre rule",
+        "note": "Clamped vertically beside the spring; read to 0.1 cm."
+      },
+      {
+        "name": "Mass hanger and slotted masses",
+        "note": "50 g each, added one at a time."
+      },
+      {
+        "name": "Set square",
+        "note": "Helps you read the pointer at eye level."
+      }
+    ],
+    "theory": "When a load of mass m hangs on the spring, its weight F = mg stretches the spring. Within the elastic limit the extension e is directly proportional to F, so a graph of F against e is a straight line through the origin whose gradient is the spring constant k.",
+    "formulae": [
+      {
+        "expr": "F = k e",
+        "say": "F equals k times e",
+        "meaning": "F is the force in newtons, e the extension in metres, k the spring constant in N/m."
+      },
+      {
+        "expr": "F = m g",
+        "say": "F equals m times g",
+        "meaning": "m is the load in kilograms; g = 9.81 N/kg."
+      },
+      {
+        "expr": "e = l − l₀",
+        "say": "e equals l minus l nought",
+        "meaning": "Pointer reading with the load minus the reading with no load."
+      }
+    ],
+    "procedure": [
+      "Hang spring A from the clamp and record the pointer reading with no load.",
+      "Add the 50 g hanger and record the reading. Keep adding 50 g masses up to 300 g, recording each reading.",
+      "Calculate each extension and force, and plot F against e.",
+      "Find the gradient of the straight part of the graph. This is k.",
+      "Continue loading up to 600 g. Note where the graph stops being straight.",
+      "Remove all masses and check whether the spring returns to its original length."
+    ],
+    "safety": [
+      "Keep your feet clear of the stand base in case masses fall.",
+      "Do not overload the spring beyond the range given."
+    ],
+    "variables": [
+      {
+        "name": "Load",
+        "kind": "Independent",
+        "symbol": "m (g)",
+        "range": "0 to 600 g in 50 g steps"
+      },
+      {
+        "name": "Extension",
+        "kind": "Dependent",
+        "symbol": "e (cm)",
+        "range": "Measured"
+      },
+      {
+        "name": "Spring used",
+        "kind": "Controlled",
+        "symbol": "k (N/m)",
+        "range": "Same spring for one set of readings"
+      }
+    ],
+    "assumptions": [
+      "The spring itself is light.",
+      "The 50 g hanger counts as part of the load.",
+      "g = 9.81 N/kg."
+    ],
+    "expected": [
+      "F against e is a straight line through the origin up to the elastic limit.",
+      "The gradient for spring A is about 20 N/m."
+    ]
+  },
+  {
+    "slug": "density",
+    "area": "mechanics",
+    "title": "Determination of Density",
+    "full_title": "Determination of the Density of Solids",
+    "summary": "Weigh regular and irregular solids, find their volume by measurement or water displacement and calculate density.",
+    "level": "SHS 1",
+    "difficulty": "Easy",
+    "duration": "25 min",
+    "lab_ready": false,
+    "aim": "To determine the density of regular and irregular solids.",
+    "objectives": [
+      "Measure mass with an electronic balance.",
+      "Find volume from dimensions or by displacement of water.",
+      "Calculate density and predict which objects float."
+    ],
+    "concepts": [
+      {
+        "title": "Density",
+        "body": "The mass per unit volume of a substance. Each material has its own density, whatever the size of the piece."
+      },
+      {
+        "title": "Displacement",
+        "body": "An irregular solid lowered into water pushes aside its own volume of water, so the rise in the water level equals its volume."
+      },
+      {
+        "title": "Floating",
+        "body": "Objects less dense than water (1.00 g/cm³) float."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Electronic balance",
+        "note": "Reads to 0.1 g; has a tare button."
+      },
+      {
+        "name": "Vernier calipers and ruler",
+        "note": "For the sides of regular solids; calipers read to 0.01 cm."
+      },
+      {
+        "name": "Measuring cylinder (100 cm³)",
+        "note": "Read at the bottom of the meniscus, to 1 cm³."
+      },
+      {
+        "name": "Eureka (displacement) can",
+        "note": "Overflow water is caught and measured."
+      },
+      {
+        "name": "Thread",
+        "note": "For lowering objects gently into water."
+      },
+      {
+        "name": "Solids",
+        "note": "Aluminium cube, copper cylinder, iron bolt, glass marble, wooden block, cork and a stone."
+      }
+    ],
+    "theory": "Density is mass divided by volume. For a regular solid, volume is calculated from its measured dimensions. For an irregular solid, the volume equals the volume of water it displaces.",
+    "formulae": [
+      {
+        "expr": "ρ = m / V",
+        "say": "rho equals m over V",
+        "meaning": "Density in g/cm³ from mass in g and volume in cm³."
+      },
+      {
+        "expr": "V = V₂ − V₁",
+        "say": "V equals V two minus V one",
+        "meaning": "Water level after minus water level before."
+      },
+      {
+        "expr": "1 g/cm³ = 1000 kg/m³",
+        "say": "one gram per cubic centimetre equals one thousand kilograms per cubic metre",
+        "meaning": "Unit conversion."
+      }
+    ],
+    "procedure": [
+      "Place the aluminium cube on the balance and record its mass.",
+      "Measure its sides with the calipers and calculate its volume.",
+      "Calculate its density.",
+      "Fill the measuring cylinder to 50 cm³, lower the iron bolt in on a thread and record the new level.",
+      "Calculate the volume and density of the bolt.",
+      "Compare your values with the accepted densities and predict which objects float."
+    ],
+    "safety": [
+      "Lower objects gently so the cylinder does not crack.",
+      "Wipe up spilled water."
+    ],
+    "variables": [
+      {
+        "name": "Object",
+        "kind": "Independent",
+        "symbol": "–",
+        "range": "Seven objects"
+      },
+      {
+        "name": "Mass and volume",
+        "kind": "Measured",
+        "symbol": "m (g), V (cm³)",
+        "range": "Balance and cylinder"
+      },
+      {
+        "name": "Density",
+        "kind": "Calculated",
+        "symbol": "ρ (g/cm³)",
+        "range": "–"
+      }
+    ],
+    "assumptions": [
+      "Objects do not absorb water.",
+      "Water density is 1.00 g/cm³."
+    ],
+    "expected": [
+      "Aluminium about 2.70 g/cm³, iron about 7.87 g/cm³.",
+      "Wood and cork float in water."
+    ]
+  },
+  {
+    "slug": "laws-of-reflection",
+    "area": "optics",
+    "title": "Laws of Reflection",
+    "full_title": "Verification of the Laws of Reflection",
+    "summary": "Shine a ray at a plane mirror, measure the angles of incidence and reflection and show that they are equal.",
+    "level": "SHS 1 · Activity 4.1",
+    "difficulty": "Easy",
+    "duration": "20 min",
+    "lab_ready": true,
+    "aim": "To verify that the angle of incidence is equal to the angle of reflection for a plane mirror.",
+    "objectives": [
+      "Draw the normal at the point of incidence.",
+      "Measure the angle of incidence and the angle of reflection with a protractor.",
+      "Show that i = r for a range of angles and plot r against i."
+    ],
+    "concepts": [
+      {
+        "title": "The normal",
+        "body": "A line drawn at 90° to the mirror at the point where the ray strikes it. All angles in optics are measured from the normal, not from the mirror."
+      },
+      {
+        "title": "Angle of incidence, i",
+        "body": "The angle between the incident ray and the normal."
+      },
+      {
+        "title": "Angle of reflection, r",
+        "body": "The angle between the reflected ray and the normal."
+      },
+      {
+        "title": "First law",
+        "body": "The incident ray, the reflected ray and the normal at the point of incidence all lie in the same plane."
+      },
+      {
+        "title": "Second law",
+        "body": "The angle of incidence is equal to the angle of reflection."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Ray box with single slit",
+        "note": "Produces one narrow ray. Can be swapped for a laser pointer.",
+        "icon": "ray-box"
+      },
+      {
+        "name": "Plane mirror in holder",
+        "note": "Stands upright on the paper along the mirror line.",
+        "icon": "mirror"
+      },
+      {
+        "name": "Drawing board and paper",
+        "note": "The mirror line and normal are drawn in pencil.",
+        "icon": "board"
+      },
+      {
+        "name": "Protractor",
+        "note": "Centred on the point of incidence to measure angles to 1°.",
+        "icon": "protractor"
+      },
+      {
+        "name": "Ruler",
+        "note": "For drawing and measuring ray lines.",
+        "icon": "ruler"
+      },
+      {
+        "name": "Optical pins",
+        "note": "For the pin method: pins placed on a ray line appear in line.",
+        "icon": "pin"
+      }
+    ],
+    "theory": "Light travels in straight lines. When a ray strikes a plane mirror it is reflected so that the angle between the reflected ray and the normal equals the angle between the incident ray and the normal. If the mirror is turned through an angle α while the incident ray stays fixed, the reflected ray turns through 2α.",
+    "formulae": [
+      {
+        "expr": "i = r",
+        "say": "i equals r",
+        "meaning": "Angle of incidence equals angle of reflection, both measured from the normal."
+      },
+      {
+        "expr": "deviation = 180° − 2i",
+        "say": "deviation equals 180 degrees minus 2 i",
+        "meaning": "How much the ray's direction changes at the mirror."
+      },
+      {
+        "expr": "mirror turns α → reflected ray turns 2α",
+        "say": "if the mirror turns by alpha, the reflected ray turns by two alpha",
+        "meaning": "Extension result."
+      }
+    ],
+    "procedure": [
+      "Draw the mirror line and a normal on the paper. Stand the mirror on the line.",
+      "Set the ray box so the incident ray strikes the mirror where the normal meets it, at i = 20°.",
+      "Mark the reflected ray with two crosses, then measure r with the protractor.",
+      "Record i and r. Repeat for 30°, 40°, 50°, 60° and 70°.",
+      "Plot r against i and draw the line of best fit.",
+      "State your conclusion about i and r."
+    ],
+    "safety": [
+      "Never look directly into a laser beam or point it at anyone.",
+      "Handle the glass mirror by its holder; edges can be sharp."
+    ],
+    "variables": [
+      {
+        "name": "Angle of incidence",
+        "kind": "Independent",
+        "symbol": "i (°)",
+        "range": "0° to 85°, step 1°"
+      },
+      {
+        "name": "Angle of reflection",
+        "kind": "Dependent",
+        "symbol": "r (°)",
+        "range": "Measured to 1°"
+      },
+      {
+        "name": "Mirror and point of incidence",
+        "kind": "Controlled",
+        "symbol": "–",
+        "range": "Kept fixed"
+      }
+    ],
+    "assumptions": [
+      "Rays are thin straight lines (geometric optics).",
+      "The mirror is flat and reflects all the light at its silvered surface, which stands on the mirror line.",
+      "Angles are read to the nearest 1° unless you change the protractor precision."
+    ],
+    "expected": [
+      "r equals i for every angle, within 1°.",
+      "r against i is a straight line through the origin with gradient 1.",
+      "At i = 0° the ray reflects straight back along the normal."
+    ],
+    "bench": "A drawing board with paper. The mirror line and the normal at O are drawn on it. A ray box, a plane mirror in its stand, a protractor, a ruler and optical pins are ready to use.",
+    "how": [
+      "Follow the procedure card on the left. It ticks each step when you have done it.",
+      "Click a piece of apparatus to select it. Drag it to move it, or use its controls on the right.",
+      "Centre the protractor on O and press Read protractor to measure the angles, then press Record.",
+      "Open Results for your table and graph, and write your conclusion in the Notebook."
+    ],
+    "wassce": [
+      {
+        "exam": "WASSCE (SC) May/June 2018, Paper 3, Alternative B, Question 2(b)",
+        "url": "https://waeconline.org.ng/e-Learning/Physics/Phys327mq2B.html",
+        "question": "You are given a plane mirror, a drawing board, plain sheets and optical pins. Stand the mirror upright on the paper and draw the line AB along its reflecting surface, then remove it. Draw the normal NQ at the middle Q of AB, and the line ST through A at right angles to AB. Mark C on ST with AC = x = 1.5 cm and draw CQ as the incident ray; fix P1 and P2 on it. Replace the mirror and fix P3 and P4 in line with the images of P1 and P2. Remove the mirror and pins and join P3 P4 to meet AB at Q. Measure the angles ACQ and CQN, evaluate 1/x and tan of the second angle, and repeat for x = 2.5, 3.5, 4.5 and 6.0 cm. Tabulate, plot tan against 1/x, find the slope and state two precautions. Attach your traces.",
+        "part_b": "(i) Distinguish between regular and diffuse reflection. (ii) An object is 25 cm in front of a plane mirror. How far is the image from the object, and how big is it compared with the object?",
+        "examiner": "Marks went to five complete traces showing the normal, the incident and reflected rays, angles in degrees, 1/x to at least 3 decimal places, a composite table and a line of best fit. Accepted precautions include upright pins, pins about 4 cm apart, avoiding parallax and neat traces."
+      },
+      {
+        "exam": "WAEC May/June 2010, Physics practical, Question 5 (Alternative b)",
+        "url": "https://waeconline.org.ng/e-learning/Physics/Phys120mq5.html",
+        "question": "Fix a sheet on the board, stand the plane mirror on it and trace its outline MN. Mark the middle B and draw the normal AB. Draw a line XY through B at θ = 10° to the mirror line. Fix P1 and P2 on AB, replace the mirror and turn it about B until it lies along XY. Fix P3 and P4 in line with the images of P1 and P2. Remove the mirror, join P3 P4 to meet MN at B and measure the angle φ. Repeat for θ = 15°, 20°, 25° and 30°. Tabulate, plot φ against θ, find the slope and state two precautions.",
+        "part_b": "(i) State the laws of reflection. (ii) Give four uses of plane mirrors.",
+        "examiner": "The least popular question, but well answered by those who tried it. Some candidates lost marks for not attaching their traces. φ should come out close to 2θ, so the slope is about 2."
+      }
+    ],
+    "ghana": {
+      "name": "Ghana Ministry of Education, SHS Physics Teacher Manual, Year 1 Book 2, Section 5 (Week 13: refraction, refractive index and total internal reflection)",
+      "url": "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/Physics-1.pdf"
+    }
+  },
+  {
+    "slug": "snells-law",
+    "area": "optics",
+    "title": "Refraction through a Glass Block",
+    "full_title": "Refraction through a Rectangular Glass Block (Pin Method)",
+    "summary": "Trace rays through a glass block with optical pins, look through the block to line up the images, and find n from a graph of sin i against sin r.",
+    "level": "SHS 2 · WASSCE practical",
+    "difficulty": "Medium",
+    "duration": "40 min",
+    "lab_ready": true,
+    "aim": "To trace the path of a ray of light through a rectangular glass block using optical pins, and to determine the refractive index of the glass.",
+    "objectives": [
+      "Trace the outline of a glass block and draw the normal at the point of incidence.",
+      "Use the pin method: line up pins with the images of other pins seen through the glass.",
+      "Measure the angles of incidence and refraction with a protractor.",
+      "Plot sin i against sin r and find the refractive index n from the slope."
+    ],
+    "concepts": [
+      {
+        "title": "Refraction",
+        "body": "Light changes direction at a boundary because its speed changes."
+      },
+      {
+        "title": "Towards the normal",
+        "body": "Entering a denser medium, the ray bends towards the normal; leaving it, the ray bends away."
+      },
+      {
+        "title": "Lateral displacement",
+        "body": "The ray leaving a rectangular block is parallel to the incident ray but shifted sideways."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Rectangular glass block",
+        "note": "About 10 cm × 6 cm × 1.8 cm, n = 1.50.",
+        "icon": "board"
+      },
+      {
+        "name": "Four optical pins",
+        "note": "Stuck upright into the paper. You line them up by eye.",
+        "icon": "pin"
+      },
+      {
+        "name": "Drawing board, paper and thumb pins",
+        "note": "A sheet of plain paper pinned to the board.",
+        "icon": "board"
+      },
+      {
+        "name": "Protractor",
+        "note": "To set the angle of incidence and measure r.",
+        "icon": "protractor"
+      },
+      {
+        "name": "Ruler and sharp pencil",
+        "note": "For the outline and the ray lines.",
+        "icon": "ruler"
+      }
+    ],
+    "theory": "When light passes from air into glass it slows down and bends towards the normal. Snell's law says that, for light passing from one medium into another, sin i / sin r is a constant: the refractive index n. A pin seen through the block appears shifted sideways, because its light is refracted at both faces. When the images of P1 and P2 and the pins P3 and P4 all appear in one straight line, the line P3 P4 is the path of the emergent ray. The emergent ray is parallel to the incident ray (the faces are parallel) but laterally displaced.",
+    "formulae": [
+      {
+        "expr": "n = sin i / sin r",
+        "say": "n equals sine i over sine r",
+        "meaning": "Snell's law, from air into glass."
+      },
+      {
+        "expr": "n = speed of light in air / speed in glass",
+        "say": "n equals the speed of light in air over the speed in glass",
+        "meaning": "Meaning of refractive index."
+      },
+      {
+        "expr": "slope of sin i against sin r = n",
+        "say": "the slope of sine i against sine r equals n",
+        "meaning": "How the graph gives n."
+      }
+    ],
+    "procedure": [
+      "Fix a sheet of paper on the drawing board. Place the glass block on it and trace its outline ABCD. Remove the block.",
+      "Mark N on AB about a quarter of the way from A and draw the normal at N.",
+      "Draw an incident ray making an angle i = 20° with the normal at N. Fix pins P1 and P2 upright on it, at least 4 cm apart.",
+      "Replace the block on its outline. Looking through side DC, fix P3 and P4 so that they appear in a straight line with the images of P1 and P2.",
+      "Remove the block. Join P3 and P4 and produce the line to meet DC at E. Join NE.",
+      "Measure the angle of refraction r between NE and the normal.",
+      "Repeat for i = 30°, 40°, 50° and 60°. Tabulate i, r, sin i and sin r (to 3 decimal places).",
+      "Plot sin i on the vertical axis against sin r on the horizontal axis and find the slope, n.",
+      "State two precautions taken to ensure accurate results."
+    ],
+    "safety": [
+      "Handle the glass block carefully; chipped edges are sharp.",
+      "Push the pins in with the board flat on the bench, and keep the points away from your fingers."
+    ],
+    "variables": [
+      {
+        "name": "Angle of incidence",
+        "kind": "Independent",
+        "symbol": "i (°)",
+        "range": "20° to 60°"
+      },
+      {
+        "name": "Angle of refraction",
+        "kind": "Dependent",
+        "symbol": "r (°)",
+        "range": "Measured"
+      },
+      {
+        "name": "Glass block",
+        "kind": "Controlled",
+        "symbol": "n",
+        "range": "Same block throughout"
+      }
+    ],
+    "assumptions": [
+      "One colour of light (no dispersion).",
+      "The faces of the block are flat and parallel.",
+      "The pins are vertical."
+    ],
+    "expected": [
+      "r is always smaller than i: the ray bends towards the normal in the glass.",
+      "At i = 30°, r ≈ 19.5°; at i = 60°, r ≈ 35.3°.",
+      "sin i against sin r is a straight line through the origin with slope about 1.50."
+    ],
+    "bench": "A drawing board with plain paper, a rectangular glass block, a protractor, a ruler and four optical pins (in the cabinet and on the pin tool).",
+    "how": [
+      "Follow the procedure card. Each step ticks when you have done it on the paper. \"Show me\" does a step for you if you are stuck.",
+      "Select the block to draw round it, lift it off and put it back.",
+      "Use the line tool to rule lines. It squares itself to the outline and holds a line on the pins, like a ruler.",
+      "Press the eye button (G) to look through the block at eye level and line up the pins.",
+      "Measure with the protractor at N, then Record. Results draws the sin i against sin r graph."
+    ],
+    "wassce": [
+      {
+        "exam": "WASSCE (SC) May/June 2023, Paper 3, Question 2(a)",
+        "url": "https://www.waeconline.org.ng/e-learning/Physics/Phys340mq2A.html",
+        "question": "You are provided with a rectangular glass block, a drawing board, drawing sheets, four optical pins and other necessary materials. Measure and record the width of the block. Trace its outline ABCD. Mark Q on AB with AQ = 1.5 cm and draw the normal at Q. Draw a line UQ making i = 10° with the normal and fix P1 and P2 on it. Looking through side DC, fix P3 and P4 in line with the images of P1 and P2. Remove the block, join P3 P4 to meet DC at E, produce UQ to meet DC at F and draw EQ. Measure r and d = EF. Evaluate tan i, tan r and V = tan i − tan r. Repeat for i = 20°, 30°, 40° and 50°. Tabulate, plot d against V, find the slope and state two precautions.",
+        "part_b": "(i) State the condition for total internal reflection at an air–glass interface. (ii) State Snell's law.",
+        "examiner": "Most candidates followed the instructions well, but many did not space the pins far enough apart."
+      },
+      {
+        "exam": "WASSCE (PC 2nd series) 2018, Paper 3, Question 2",
+        "url": "https://www.waeconline.org.ng/e-learning/Physics/Phys327aq2.html",
+        "question": "Trace the outline QRST of a rectangular glass block. Draw the normal at A, 2 cm from Q. Draw a line DA making i = 30° with the normal and fix P1 and P2 on it. Fix P3 and P4 to appear in line with the images of P1 and P2 seen through side TS. Draw the line through P3 and P4 to meet TS at C and join AC. Measure the angles and lengths asked for, tabulate, plot the graph with cos θ on the vertical axis, find the slope and state two precautions.",
+        "part_b": "(i) Define the principal axis of a concave mirror. (ii) An object 2 cm high is 6 cm in front of a concave mirror and its image is 4.1 cm high. Calculate the magnification and the image distance.",
+        "examiner": "Most candidates could not measure and evaluate θ to the correct number of decimal places, and many chose poor graph scales."
+      },
+      {
+        "exam": "WASSCE (SC) May/June 2017, Paper 3, Question 2(b)",
+        "url": "https://www.waeconline.org.ng/e-learning/Physics/Phys326mq2B.html",
+        "question": "With a rectangular glass prism (block), trace the outline ABCD and draw the normal through AB and DC. Trace an incident ray with pins P1 and P2 so that i = 5°. Replace the block and trace the emergent ray with P3 and P4 in line with P2 and the image of P1. Measure θ, the angle between the emergent ray and the face, and evaluate cos θ and sin i. Repeat for i = 10°, 15°, 20° and 25°, plot cos θ against sin i, find the slope and state two precautions.",
+        "part_b": "(i) State the laws of refraction. (ii) Explain the statement: the refractive index of a material is 1.65.",
+        "examiner": "Many candidates could not record sin i and cos θ to 3 decimal places. Expected precautions include vertical pins, avoiding parallax on the protractor, and P3 and P4 at least 4 cm apart."
+      }
+    ],
+    "ghana": {
+      "name": "Ghana Ministry of Education, SHS Physics Teacher Manual, Year 1 Book 2, Section 5 (Week 13: refraction, refractive index and total internal reflection)",
+      "url": "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/Physics-1.pdf"
+    }
+  },
+  {
+    "slug": "apparent-depth",
+    "area": "optics",
+    "title": "Apparent Depth",
+    "full_title": "Determination of Refractive Index by the Apparent Depth Method",
+    "summary": "Use a search pin and no-parallax to locate the image of a coin under water and compare real and apparent depth.",
+    "level": "SHS 2",
+    "difficulty": "Medium",
+    "duration": "30 min",
+    "lab_ready": false,
+    "aim": "To determine the refractive index of water using real and apparent depth.",
+    "objectives": [
+      "Locate an image by the method of no parallax.",
+      "Measure real and apparent depth.",
+      "Find n from a graph of real depth against apparent depth."
+    ],
+    "concepts": [
+      {
+        "title": "Apparent depth",
+        "body": "An object under water appears closer to the surface because light bends away from the normal as it leaves the water."
+      },
+      {
+        "title": "No parallax",
+        "body": "When the search pin and the image stay together as you move your eye, the pin is at the image position."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Tall beaker",
+        "note": "Clear sides, holds up to 20 cm of liquid."
+      },
+      {
+        "name": "Coin or object pin",
+        "note": "Lies on the bottom of the beaker."
+      },
+      {
+        "name": "Search pin on a clamp",
+        "note": "Moved up and down beside the beaker."
+      },
+      {
+        "name": "Metre rule and retort stand",
+        "note": "To read depths to 0.1 cm."
+      }
+    ],
+    "theory": "For near-normal viewing, the refractive index of a liquid equals the real depth of an object divided by its apparent depth.",
+    "formulae": [
+      {
+        "expr": "n = real depth / apparent depth",
+        "say": "n equals real depth over apparent depth",
+        "meaning": "For viewing from directly above."
+      },
+      {
+        "expr": "displacement = d (1 − 1/n)",
+        "say": "displacement equals d times one minus one over n",
+        "meaning": "How far the image is raised."
+      }
+    ],
+    "procedure": [
+      "Place the coin at the bottom of the beaker and pour water to a depth of 8 cm.",
+      "Look down from above and move the search pin until it shows no parallax with the image of the coin.",
+      "Measure the apparent depth from the surface to the search pin.",
+      "Repeat for depths of 10, 12, 14 and 16 cm.",
+      "Plot real depth against apparent depth and find the gradient, n."
+    ],
+    "safety": [
+      "Wipe up spilled liquids immediately."
+    ],
+    "variables": [
+      {
+        "name": "Real depth",
+        "kind": "Independent",
+        "symbol": "d (cm)",
+        "range": "4 to 20 cm"
+      },
+      {
+        "name": "Apparent depth",
+        "kind": "Dependent",
+        "symbol": "a (cm)",
+        "range": "Measured"
+      },
+      {
+        "name": "Liquid",
+        "kind": "Controlled",
+        "symbol": "n",
+        "range": "Water, paraffin, glycerine"
+      }
+    ],
+    "assumptions": [
+      "Viewing is from directly above.",
+      "The base of the beaker is thin."
+    ],
+    "expected": [
+      "For water, 12.0 cm real depth appears as about 9.0 cm.",
+      "The graph is a straight line with gradient about 1.33."
+    ],
+    "ghana": {
+      "name": "Ghana Ministry of Education, SHS Physics Teacher Manual, Year 1 Book 2, Section 5 (Week 13: refraction, refractive index and total internal reflection)",
+      "url": "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/Physics-1.pdf"
+    }
+  },
+  {
+    "slug": "prism-deviation",
+    "area": "optics",
+    "title": "Deviation by a Triangular Prism",
+    "full_title": "Angle of Deviation and Minimum Deviation of a Triangular Prism (Pin Method)",
+    "summary": "Trace rays through a 60° glass prism with optical pins, measure the angle of deviation, and find the minimum deviation and refractive index.",
+    "level": "SHS 2 · WASSCE practical",
+    "difficulty": "Hard",
+    "duration": "45 min",
+    "lab_ready": true,
+    "aim": "To trace rays through a triangular glass prism using optical pins, to find how the angle of deviation D varies with the angle of incidence i, and to determine the minimum deviation and the refractive index of the glass.",
+    "objectives": [
+      "Trace the outline of a prism and draw the normal at the point of incidence.",
+      "Use the pin method to locate the emergent ray through a prism.",
+      "Measure the angle of deviation D for several angles of incidence.",
+      "Plot D against i, find the minimum deviation Dm and calculate n."
+    ],
+    "concepts": [
+      {
+        "title": "Refracting angle, A",
+        "body": "The angle between the two faces the light passes through. For an equilateral prism A = 60°."
+      },
+      {
+        "title": "Angle of deviation, D",
+        "body": "The angle between the incident ray produced forwards and the emergent ray produced backwards."
+      },
+      {
+        "title": "Minimum deviation, Dm",
+        "body": "As i increases, D falls to a minimum and then rises. At minimum deviation the ray passes through the prism symmetrically."
+      },
+      {
+        "title": "Refractive index",
+        "body": "n = sin((A + Dm)/2) / sin(A/2)."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Triangular glass prism",
+        "note": "Equilateral, 7 cm sides, A = 60°.",
+        "icon": "board"
+      },
+      {
+        "name": "Four optical pins",
+        "note": "Lined up by eye through the prism.",
+        "icon": "pin"
+      },
+      {
+        "name": "Drawing board, paper and thumb pins",
+        "note": "Plain paper pinned to the board.",
+        "icon": "board"
+      },
+      {
+        "name": "Protractor, ruler and sharp pencil",
+        "note": "To set i and measure D.",
+        "icon": "protractor"
+      }
+    ],
+    "theory": "Light is refracted at both faces of the prism and bent towards the base. The total change in direction is the angle of deviation D. D depends on the angle of incidence: it is large for small and large i, and smallest when the ray passes symmetrically through the prism. From the refracting angle A and the minimum deviation Dm, n = sin((A + Dm)/2) / sin(A/2).",
+    "formulae": [
+      {
+        "expr": "D = i + e − A",
+        "say": "D equals i plus e minus A",
+        "meaning": "Deviation from the angles of incidence and emergence."
+      },
+      {
+        "expr": "n = sin((A + Dm)/2) / sin(A/2)",
+        "say": "n equals sine of A plus D m over 2, over sine of A over 2",
+        "meaning": "Refractive index from minimum deviation."
+      }
+    ],
+    "procedure": [
+      "Fix a sheet of paper on the drawing board. Place the prism on it and trace its outline ABC. Measure and record the refracting angle A.",
+      "Remove the prism. Draw the normal at N on AB and a line making i = 30° with the normal. Fix pins P1 and P2 on it.",
+      "Replace the prism. Looking through side AC, fix P3 and P4 in line with the images of P1 and P2.",
+      "Remove the prism. Join P3 and P4 to meet AC at E. Produce the incident ray forwards and the emergent ray backwards to meet at Z.",
+      "Measure the angle of deviation D at Z.",
+      "Repeat for i = 40°, 50°, 60° and 70°. Tabulate i and D.",
+      "Plot D on the vertical axis against i on the horizontal axis, starting both axes from the origin, and draw a smooth curve.",
+      "From the graph, read the minimum deviation Dm and calculate n.",
+      "State two precautions taken to ensure accurate results."
+    ],
+    "safety": [
+      "Handle the prism by its top and bottom faces; the edges can chip."
+    ],
+    "variables": [
+      {
+        "name": "Angle of incidence",
+        "kind": "Independent",
+        "symbol": "i (°)",
+        "range": "30° to 70°"
+      },
+      {
+        "name": "Angle of deviation",
+        "kind": "Dependent",
+        "symbol": "D (°)",
+        "range": "Measured"
+      },
+      {
+        "name": "Refracting angle",
+        "kind": "Controlled",
+        "symbol": "A",
+        "range": "60°"
+      }
+    ],
+    "assumptions": [
+      "One colour of light.",
+      "The prism faces are flat.",
+      "The pins are vertical."
+    ],
+    "expected": [
+      "D falls and then rises as i increases from 30° to 70°.",
+      "The minimum deviation is about 37° near i ≈ 48°.",
+      "n = sin((60° + 37.2°)/2) / sin 30° ≈ 1.50."
+    ],
+    "bench": "A drawing board with plain paper, an equilateral glass prism, a protractor, a ruler and four optical pins.",
+    "how": [
+      "Follow the procedure card. Each step ticks when you have done it. \"Show me\" does a step for you if you are stuck.",
+      "Select the prism to draw round it, lift it off and put it back.",
+      "Rule lines with the line tool. Start a line on a pin and drag past another pin: it holds the line on both, like a ruler.",
+      "Press the eye button (G) to look through face AC at eye level. The images are bent towards the base, so turn your head that way.",
+      "Measure i at N and D at Z with the protractor, then Record. Results draws D against i."
+    ],
+    "wassce": [
+      {
+        "exam": "WASSCE (SC) May/June 2015, Paper 3, Question 2(a)",
+        "url": "https://www.waeconline.org.ng/e-learning/Physics/Phys3224mq2A.html",
+        "question": "You are provided with a triangular glass prism, four optical pins and other necessary materials. Draw the outline UMR of the prism and measure the angle at U. Draw the normal to UM at N and a line TN making an angle of 60° with the normal; fix P1 and P2 on it. Replace the prism and fix P3 and P4 in line with the images of P1 and P2 seen from side UR. Remove the prism, join P3 P4 and produce it to meet TN produced at Z, and draw the normal at the point of emergence. Measure the angle of emergence e and the angle of deviation d. Repeat for 55°, 50°, 40° and 35°. Tabulate, plot d against e with both axes from (0, 0), draw a smooth curve, find the minimum deviation and the corresponding e, calculate the refractive index and state two precautions.",
+        "part_b": "(i) State the conditions necessary for total internal reflection. (ii) The critical angle of a substance is 39°. Calculate its refractive index.",
+        "examiner": "Popular, but most candidates traced poorly and measured e and d badly. Some did not draw the normal at the point of emergence, and some drew straight lines instead of a smooth curve."
+      },
+      {
+        "exam": "WASSCE (SC) May/June 2019, Paper 3, Question 1(b)",
+        "url": "https://www.waeconline.org.ng/e-learning/Physics/Phys328mq1B.html",
+        "question": "You are provided with a triangular prism, a drawing board, drawing sheets, four optical pins and other materials. Draw the outline ABC, measure the refracting angle A. Draw a line DF making an angle β = 20° with BA and fix P1 and P2 on it. Replace the prism and, looking through AC, fix P3 and P4 in line with the images of P1 and P2. Join P3 P4 to meet AC and measure the angle γ. Evaluate θ = 90 − β and Φ = 90 − γ. Repeat for β = 30°, 35°, 40° and 50°. Plot θ against Φ from the origin, draw a smooth curve and the line at 45° through the origin, read θm and Φm where they cross, evaluate µ = sin θm / sin(A/2) and state two precautions.",
+        "part_b": "(i) Define dispersion of light. (ii) Light passes from a medium into air with i = 20°. The speed of light is 2.0 × 10⁸ m/s in the medium and 3.0 × 10⁸ m/s in air. Calculate the angle of refraction.",
+        "examiner": "Performance was poor. Many candidates did not start the graph from (0, 0), so they could not find θm and Φm. Expected µ ≈ 1.5 ± 10%."
+      },
+      {
+        "exam": "WASSCE (SC) May/June 2020, Paper 3, Alternative A, Question 2(a)",
+        "url": "https://waeconline.org.ng/E-Learning/Physics/Phys330mq2A.html",
+        "question": "Trace the outline ABC of a triangular glass prism and measure the refracting angle A. Choose N on AC and draw MO through N at a glancing angle β = 60° to AC; fix P1 and P2 on it. Replace the prism and, looking through AB, fix P3 and P4 in line with the images of P1 and P2. Remove the prism, join P3 P4 and produce the line to meet MO. Measure the angles α and γ and evaluate the angles from the normal (90° − β and 90° − α). Repeat for β = 65°, 70°, 75° and 80°. Tabulate, plot γ against the evaluated difference with both axes from (0, 0), find the slope and intercept, and state two precautions.",
+        "part_b": "",
+        "examiner": "Poorly attempted: many candidates could not measure the angles correctly. No trace attached, or no pin marks on the trace, meant zero for the observations."
+      }
+    ],
+    "ghana": {
+      "name": "Ghana Ministry of Education, SHS Physics Teacher Manual, Year 1 Book 2, Section 5 (Week 13: refraction, refractive index and total internal reflection)",
+      "url": "https://curriculumresources.edu.gh/wp-content/uploads/2024/09/Physics-1.pdf"
+    }
+  },
+  {
+    "slug": "heating-rates",
+    "area": "heat",
+    "title": "Heating Rates of Materials",
+    "full_title": "Comparison of the Heating Rates of Different Materials",
+    "summary": "Heat equal masses of water, oil, sand and metals with identical heaters and compare how fast they warm up.",
+    "level": "SHS 2",
+    "difficulty": "Easy",
+    "duration": "25 min",
+    "lab_ready": false,
+    "aim": "To compare the rates at which different materials heat up when supplied with the same power.",
+    "objectives": [
+      "Record temperature against time for different materials.",
+      "Compare heating rates from the gradients of the graphs.",
+      "Link the result to specific heat capacity and land and sea breezes."
+    ],
+    "concepts": [
+      {
+        "title": "Specific heat capacity",
+        "body": "The heat needed to raise the temperature of 1 kg of a substance by 1 °C."
+      },
+      {
+        "title": "Same heat, different rise",
+        "body": "With equal power and mass, a material with a smaller c warms faster."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Identical immersion heaters",
+        "note": "Equal power, default 100 W."
+      },
+      {
+        "name": "Identical containers",
+        "note": "1 kg of each sample."
+      },
+      {
+        "name": "Thermometers",
+        "note": "Read to 0.5 °C."
+      },
+      {
+        "name": "Stopwatch, stirrers and lagging",
+        "note": "For timing, uniform temperature and less heat loss."
+      }
+    ],
+    "theory": "Each sample receives the same power P. Its temperature rises at a rate P / (mc) at first, and more slowly later as it loses heat to the room.",
+    "formulae": [
+      {
+        "expr": "Q = P t = m c Δθ",
+        "say": "Q equals P t equals m c delta theta",
+        "meaning": "Energy supplied and temperature rise."
+      },
+      {
+        "expr": "rate = P / (m c)",
+        "say": "rate equals P over m c",
+        "meaning": "Starting rate of temperature rise."
+      }
+    ],
+    "procedure": [
+      "Set up 1 kg of water and 1 kg of sand at room temperature.",
+      "Switch both heaters on together and start the clock.",
+      "Record both temperatures every 30 seconds for 10 minutes.",
+      "Plot both on one graph. Which heats faster?",
+      "Repeat with cooking oil or aluminium."
+    ],
+    "safety": [
+      "Do not touch heaters or hot containers.",
+      "Switch heaters off before removing them from the liquid."
+    ],
+    "variables": [
+      {
+        "name": "Material",
+        "kind": "Independent",
+        "symbol": "c",
+        "range": "Water, oil, sand, aluminium, copper"
+      },
+      {
+        "name": "Temperature",
+        "kind": "Dependent",
+        "symbol": "θ (°C)",
+        "range": "Measured every 30 s"
+      },
+      {
+        "name": "Power, mass, time",
+        "kind": "Controlled",
+        "symbol": "P, m, t",
+        "range": "Same for every sample"
+      }
+    ],
+    "assumptions": [
+      "Equal masses and identical heaters.",
+      "Each sample is stirred so its temperature is uniform."
+    ],
+    "expected": [
+      "Water heats slowest (about 1.4 °C per minute with 100 W).",
+      "Sand and metals heat much faster."
+    ]
+  },
+  {
+    "slug": "specific-heat-capacity",
+    "area": "heat",
+    "title": "Specific Heat Capacity (Mixtures)",
+    "full_title": "Specific Heat Capacity of a Solid by the Method of Mixtures",
+    "summary": "Transfer a hot metal into water in a calorimeter and use heat lost = heat gained to find its specific heat capacity.",
+    "level": "SHS 2",
+    "difficulty": "Medium",
+    "duration": "30 min",
+    "lab_ready": false,
+    "aim": "To determine the specific heat capacity of a solid by the method of mixtures.",
+    "objectives": [
+      "Measure masses and temperatures before and after mixing.",
+      "Apply the principle heat lost = heat gained.",
+      "Explain why a slow transfer gives a low value."
+    ],
+    "concepts": [
+      {
+        "title": "Heat lost = heat gained",
+        "body": "With negligible losses, the heat lost by the hot solid equals the heat gained by the water and calorimeter."
+      },
+      {
+        "title": "Final temperature",
+        "body": "Solid, water and calorimeter end at the same temperature."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Copper calorimeter with lid and stirrer",
+        "note": "Mass 0.1 kg, c = 390 J/(kg °C), in a lagging jacket."
+      },
+      {
+        "name": "Boiling water bath",
+        "note": "Heats the solid to about 100 °C."
+      },
+      {
+        "name": "Thermometers and balance",
+        "note": "Read to 0.5 °C and 0.1 g."
+      },
+      {
+        "name": "Metal solid on a thread",
+        "note": "Aluminium, iron, copper, brass or unknown."
+      }
+    ],
+    "theory": "The hot solid cools from θ_s to θ_f while the water and calorimeter warm from θ_w to θ_f. Equating heat lost and heat gained lets you calculate c for the solid.",
+    "formulae": [
+      {
+        "expr": "m_s c_s (θ_s − θ_f) = (m_w c_w + m_c c_c)(θ_f − θ_w)",
+        "say": "heat lost by the solid equals heat gained by water and calorimeter",
+        "meaning": "Principle of mixtures."
+      }
+    ],
+    "procedure": [
+      "Weigh the empty calorimeter, add about 200 g of water and weigh again. Record θ_w.",
+      "Weigh the solid and hang it in boiling water until it reaches about 100 °C.",
+      "Transfer it quickly into the calorimeter and replace the lid.",
+      "Stir and record the highest steady temperature θ_f.",
+      "Calculate c for the solid and compare with the accepted value."
+    ],
+    "safety": [
+      "Use tongs or the thread to move the hot solid.",
+      "Keep the boiling water bath stable on the tripod."
+    ],
+    "variables": [
+      {
+        "name": "Solid",
+        "kind": "Independent",
+        "symbol": "c_s",
+        "range": "Five metals"
+      },
+      {
+        "name": "Final temperature",
+        "kind": "Dependent",
+        "symbol": "θ_f (°C)",
+        "range": "Measured"
+      },
+      {
+        "name": "Masses and starting temperatures",
+        "kind": "Controlled",
+        "symbol": "m, θ",
+        "range": "Recorded"
+      }
+    ],
+    "assumptions": [
+      "Negligible heat loss to the surroundings after mixing (lagged calorimeter with lid).",
+      "c of water = 4200 J/(kg °C)."
+    ],
+    "expected": [
+      "Aluminium (0.1 kg at 100 °C) into 0.2 kg water at 28 °C gives θ_f ≈ 34.7 °C.",
+      "A slow transfer gives a value of c that is too low."
+    ]
+  },
+  {
+    "slug": "ohms-law",
+    "area": "electricity",
+    "title": "Ohm's Law",
+    "full_title": "Verification of Ohm's Law",
+    "summary": "Change the voltage across a resistor, record the current and show that V is proportional to I.",
+    "level": "SHS 2",
+    "difficulty": "Easy",
+    "duration": "25 min",
+    "lab_ready": false,
+    "aim": "To verify Ohm's law and determine the resistance of a resistor.",
+    "objectives": [
+      "Connect an ammeter in series and a voltmeter in parallel.",
+      "Record pairs of V and I.",
+      "Find R from the gradient of V against I."
+    ],
+    "concepts": [
+      {
+        "title": "Ohm's law",
+        "body": "For a metallic conductor at constant temperature, the current is directly proportional to the potential difference across it."
+      },
+      {
+        "title": "Meter connections",
+        "body": "An ammeter goes in series; a voltmeter goes in parallel across the component."
+      }
+    ],
+    "apparatus": [
+      {
+        "name": "Variable DC power supply",
+        "note": "0 to 12 V in 0.5 V steps."
+      },
+      {
+        "name": "Fixed resistors",
+        "note": "5, 10, 20, 47, 100 Ω and an unknown resistor."
+      },
+      {
+        "name": "Ammeter and voltmeter",
+        "note": "Read to 0.01 A and 0.1 V."
+      },
+      {
+        "name": "Switch, rheostat and wires",
+        "note": "To control and complete the circuit."
+      }
+    ],
+    "theory": "If the temperature of the conductor stays constant, V / I is constant. This constant is the resistance R, the gradient of the graph of V against I.",
+    "formulae": [
+      {
+        "expr": "V = I R",
+        "say": "V equals I times R",
+        "meaning": "V in volts, I in amperes, R in ohms."
+      }
+    ],
+    "procedure": [
+      "Connect the supply, switch, ammeter and 10 Ω resistor in series, with the voltmeter across the resistor.",
+      "Close the switch, set 1 V and record V and I.",
+      "Increase the voltage in 1 V steps up to 6 V, recording each pair.",
+      "Plot V against I and find the gradient.",
+      "Replace the resistor with the unknown one and find its resistance."
+    ],
+    "safety": [
+      "Open the switch between readings so the resistor does not heat up.",
+      "Never connect an ammeter directly across the supply."
+    ],
+    "variables": [
+      {
+        "name": "Voltage",
+        "kind": "Independent",
+        "symbol": "V (V)",
+        "range": "0 to 12 V"
+      },
+      {
+        "name": "Current",
+        "kind": "Dependent",
+        "symbol": "I (A)",
+        "range": "Measured"
+      },
+      {
+        "name": "Resistance and temperature",
+        "kind": "Controlled",
+        "symbol": "R (Ω)",
+        "range": "Fixed resistor"
+      }
+    ],
+    "assumptions": [
+      "Meters are near-ideal.",
+      "The resistor does not heat up."
+    ],
+    "expected": [
+      "6.0 V across 10 Ω gives 0.60 A.",
+      "V against I is a straight line through the origin with gradient R."
+    ]
+  }
+]

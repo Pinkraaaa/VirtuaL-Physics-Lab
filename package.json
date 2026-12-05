@@ -1,0 +1,9 @@
+{
+  "name": "virtual-physics-lab",
+  "private": true,
+  "type": "module",
+  "description": "Virtual Physics Laboratory for SHS students. PHP + MySQL site; this file only configures the JavaScript unit tests.",
+  "scripts": {
+    "test": "node tests/science.test.mjs"
+  }
+}

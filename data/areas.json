@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "mechanics",
+    "name": "Mechanics",
+    "tagline": "Forces, springs and the matter things are made of.",
+    "intro": "Hang loads on a spring and watch it stretch, then measure the mass and volume of solids to find what they are made of. Mechanics practicals train you to read a metre rule, a balance and a measuring cylinder carefully.",
+    "image": "assets/img/areas/mechanics-hookes-law.jpg",
+    "image_alt": "A spring hanging from a retort stand with slotted masses beside a metre rule.",
+    "symbol": "F = ke",
+    "independent_ready": false,
+    "apparatus": [
+      "Retort stand and clamp",
+      "Helical springs",
+      "Slotted masses",
+      "Metre rule",
+      "Electronic balance",
+      "Measuring cylinder",
+      "Vernier calipers",
+      "Eureka can"
+    ]
+  },
+  {
+    "slug": "optics",
+    "name": "Waves and Optics",
+    "tagline": "Follow light as it reflects and bends.",
+    "intro": "Shine a narrow ray of light at mirrors and glass blocks on a drawing board, mark its path and measure the angles. Optics practicals are all about careful drawing, the normal line and the protractor.",
+    "image": "assets/img/areas/optics-reflection.jpg",
+    "image_alt": "A ray of light from a ray box reflecting off a plane mirror placed on a protractor disc.",
+    "symbol": "i = r",
+    "independent_ready": true,
+    "apparatus": [
+      "Ray box",
+      "Laser pointer",
+      "Plane mirror",
+      "Rectangular glass block",
+      "Protractor",
+      "Ruler",
+      "Optical pins",
+      "Drawing board"
+    ]
+  },
+  {
+    "slug": "heat",
+    "name": "Heat",
+    "tagline": "Energy in, temperature up. But not equally.",
+    "intro": "Heat different materials with identical heaters and compare how quickly their temperatures rise, then use the method of mixtures to find the specific heat capacity of a metal.",
+    "image": "assets/img/areas/heat-beaker-thermometer.jpg",
+    "image_alt": "A beaker of water with a thermometer, heated on a hot plate.",
+    "symbol": "Q = mcΔθ",
+    "independent_ready": false,
+    "apparatus": [
+      "Immersion heater",
+      "Calorimeter",
+      "Thermometer",
+      "Beaker",
+      "Stopwatch",
+      "Lagging jacket",
+      "Electronic balance",
+      "Material samples"
+    ]
+  },
+  {
+    "slug": "electricity",
+    "name": "Electricity",
+    "tagline": "Build a circuit and let the meters tell the story.",
+    "intro": "Connect a power supply, resistor, ammeter and voltmeter, then change the voltage and watch the current respond. You will verify Ohm's law and find an unknown resistance.",
+    "image": "assets/img/areas/electricity.svg",
+    "image_alt": "Circuit drawing: a cell, switch, ammeter and resistor in series, with a voltmeter across the resistor.",
+    "symbol": "V = IR",
+    "independent_ready": false,
+    "apparatus": [
+      "DC power supply",
+      "Fixed resistors",
+      "Rheostat",
+      "Ammeter",
+      "Voltmeter",
+      "Switch",
+      "Connecting wires"
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Render apparatus pictures (developer tool)</title>
+<!--
+  Developer tool: renders a picture of each 3D apparatus model, used on the tutorial and experiment
+  pages (assets/img/apparatus/*.png). Open it through the web server, e.g.
+  http://localhost/physics-lab/tools/render-apparatus.html, then right-click each picture to save it.
+-->
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/three.module.min.js","three/addons/":"../assets/vendor/three/"}}</script>
+<style>body{font-family:sans-serif;background:#eef2f7;margin:20px} img{background:#fff;border:1px solid #ccd;margin:6px;width:240px} figure{display:inline-block;margin:0}</style>
+</head>
+<body>
+<h1>Apparatus pictures</h1>
+<div id="out"></div>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/RoomEnvironment.js';
+import { RoundedBoxGeometry } from 'three/addons/RoundedBoxGeometry.js';
+import { buildModel, woodTexture, paperBase } from '../assets/js/apparatus/optics3d.js';
+
+const W = 480, H = 360;
+const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setSize(W, H);
+r.toneMapping = THREE.ACESFilmicToneMapping;
+r.toneMappingExposure = 1.15;
+r.shadowMap.enabled = true;
+const env = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture;
+
+function board() {
+  const g = new THREE.Group();
+  const ply = new THREE.CanvasTexture(woodTexture(9, { base: '#d8b98c', dark: '#b8935f', light: '#ecd5ae', w: 1024, h: 1024, rings: 30 }));
+  ply.colorSpace = THREE.SRGBColorSpace;
+  const b = new THREE.Mesh(new RoundedBoxGeometry(470, 12, 345, 3, 2), new THREE.MeshStandardMaterial({ map: ply, roughness: 0.62 }));
+  b.position.y = 6; b.castShadow = b.receiveShadow = true; g.add(b);
+  const c = document.createElement('canvas'); c.width = 840; c.height = 594;
+  const x = c.getContext('2d'); paperBase(x, 840, 594);
+  x.setTransform(2, 0, 0, 2, 420, 297); x.strokeStyle = '#444'; x.lineWidth = 0.6;
+  x.beginPath(); x.moveTo(-150, 40); x.lineTo(150, 40); x.stroke();
+  x.setLineDash([3, 2]); x.beginPath(); x.moveTo(0, 40); x.lineTo(0, -100); x.stroke();
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(420, 297), new THREE.MeshStandardMaterial({ map: t, roughness: 0.9 }));
+  p.rotation.x = -Math.PI / 2; p.position.y = 12.1; p.receiveShadow = true; g.add(p);
+  const brass = new THREE.MeshStandardMaterial({ color: '#c9a54a', metalness: 1, roughness: 0.28 });
+  for (const [sx, sy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) {
+    const h = new THREE.Mesh(new THREE.CylinderGeometry(5, 5.4, 2, 24), brass);
+    h.position.set(sx * 201, 13, sy * 139); g.add(h);
+  }
+  return g;
+}
+
+const items = [
+  ['ray-box', () => buildModel({ type: 'raybox', props: { on: true } }), [0.9, 0.65, 0.85], 1.5],
+  ['mirror', () => buildModel({ type: 'mirror', props: {} }), [0.35, 0.45, -1], 1.45],
+  ['board', board, [0.2, 1.1, 0.9], 1.25],
+  ['protractor', () => buildModel({ type: 'protractor', props: {} }), [0, 1.6, 0.7], 1.15],
+  ['ruler', () => buildModel({ type: 'ruler', props: {} }), [0.05, 1.4, 0.8], 1.55],
+  ['pin', () => buildModel({ type: 'pin', props: {} }), [0.6, 0.35, 0.8], 1.6],
+  ['glass-block', () => buildModel({ type: 'block', props: { material: 'glass' } }), [0.7, 0.8, 0.9], 1.45],
+  ['laser', () => buildModel({ type: 'laser', props: { on: true } }), [0.5, 0.8, 0.9], 1.4],
+];
+const out = document.getElementById('out');
+window.pictures = {};
+for (const [name, make, dir, k] of items) {
+  const s = new THREE.Scene();
+  s.environment = env; s.environmentIntensity = 0.75;
+  const sun = new THREE.DirectionalLight('#fff7ec', 2.2); sun.position.set(-300, 700, 400); sun.castShadow = true;
+  sun.shadow.mapSize.set(1024, 1024);
+  Object.assign(sun.shadow.camera, { left: -300, right: 300, top: 300, bottom: -300, near: 10, far: 2000 });
+  s.add(sun);
+  const model = make();
+  model.traverse((n) => { if (n.isMesh) n.castShadow = true; });
+  s.add(model);
+  const box = new THREE.Box3().setFromObject(model);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), new THREE.ShadowMaterial({ opacity: 0.18 }));
+  ground.rotation.x = -Math.PI / 2; ground.position.y = box.min.y; ground.receiveShadow = true; s.add(ground);
+  const c = box.getCenter(new THREE.Vector3()), size = box.getSize(new THREE.Vector3()).length();
+  const cam = new THREE.PerspectiveCamera(30, W / H, 1, 6000);
+  cam.position.copy(c).add(new THREE.Vector3(...dir).normalize().multiplyScalar((size / 2) / Math.sin(THREE.MathUtils.degToRad(15)) * (k / 1.5) * 0.92));
+  cam.lookAt(c);
+  r.setClearColor(0xffffff, 0);
+  r.render(s, cam);
+  const url = r.domElement.toDataURL('image/png');
+  window.pictures[name] = url;
+  const f = document.createElement('figure');
+  f.innerHTML = `<img src="${url}" alt="${name}"><figcaption>${name}.png</figcaption>`;
+  out.appendChild(f);
+}
+window.picturesReady = true;
+</script>
+</body>
+</html>
